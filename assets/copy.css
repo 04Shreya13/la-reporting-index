@@ -1,0 +1,14 @@
+/* Small readability additions for the public copy */
+.view-content{overflow-x:auto}
+.view-content table{width:100%;border-collapse:collapse}
+.view-content th{text-align:left}
+.view-content th,.view-content td{padding:.75rem .75rem .75rem 0;border-bottom:1px solid #d9dde3;vertical-align:top}
+.view-content td a,.story a{text-decoration:underline;text-underline-offset:3px}
+.views-exposed-form{margin-bottom:1rem}
+.filter-count{margin:0 0 .5rem}
+.views-row{margin-bottom:2.5rem}
+.views-row h2{font-size:1.6rem;line-height:1.25;margin-bottom:.75rem}
+.story>div>div{margin-bottom:1rem;max-width:46rem}
+.story>div>div>div:first-child:not(:last-child){font-weight:600}
+.copy-note{font-size:.9rem;padding-bottom:2rem}
+@media(max-width:640px){.view-content th,.view-content td{padding-right:1rem}.view-content table{min-width:42rem}}
